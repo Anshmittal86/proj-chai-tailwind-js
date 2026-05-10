@@ -1,3 +1,3 @@
-import initChaiTailwind from './chaiTailwind/index.js';
+import initChaiTailwind from './chaitailwind/index.js';
 
 initChaiTailwind();
